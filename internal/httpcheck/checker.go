@@ -30,6 +30,7 @@ func NewChecker(timeout time.Duration, contains string) *Checker {
 	return &Checker{Client: c, Timeout: timeout, Contians: contains}
 }
 
+// Check выполняет одну проверку URL и возвращает result
 func (c *Checker) Check(parent context.Context, rawURL string) model.Result {
 	res := model.Result{URL: rawURL}
 
